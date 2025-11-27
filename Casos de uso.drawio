@@ -1,0 +1,179 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0" version="29.1.0" pages="3">
+  <diagram name="Perfil proletário" id="URrW5Q9xFjfc1qOi6ZHr">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Perfil proletário&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="40" x="90" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="700" width="368.78" x="277.61" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-4" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Plataforma de ensino gamificada&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="382" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Acessar o curso sem dificuldades&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="256" x="334" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Ler os textos&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="256" x="334" y="377" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Usar materiais de estudo com facilidade&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="256" x="334" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Verificar progresso e sentir motivado a continuar&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="256" x="334" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-9" edge="1" parent="1" source="4IUqQJnBaTmNtRc3wCeX-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="4IUqQJnBaTmNtRc3wCeX-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-10" edge="1" parent="1" source="4IUqQJnBaTmNtRc3wCeX-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="4IUqQJnBaTmNtRc3wCeX-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-11" edge="1" parent="1" source="4IUqQJnBaTmNtRc3wCeX-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="4IUqQJnBaTmNtRc3wCeX-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4IUqQJnBaTmNtRc3wCeX-12" edge="1" parent="1" source="4IUqQJnBaTmNtRc3wCeX-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="4IUqQJnBaTmNtRc3wCeX-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8etwv18LZfk2Qyk8hTki-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Navegar pelo conteúdo/plataforma com facilidade&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="256" x="334" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="8etwv18LZfk2Qyk8hTki-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Fazer exercícios propostos.&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="256" x="334" y="533" as="geometry" />
+        </mxCell>
+        <mxCell id="8etwv18LZfk2Qyk8hTki-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Ter um feedback amigável.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="256" x="334" y="612" as="geometry" />
+        </mxCell>
+        <mxCell id="8etwv18LZfk2Qyk8hTki-4" edge="1" parent="1" source="4IUqQJnBaTmNtRc3wCeX-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8etwv18LZfk2Qyk8hTki-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8etwv18LZfk2Qyk8hTki-5" edge="1" parent="1" source="4IUqQJnBaTmNtRc3wCeX-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8etwv18LZfk2Qyk8hTki-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8etwv18LZfk2Qyk8hTki-6" edge="1" parent="1" source="4IUqQJnBaTmNtRc3wCeX-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8etwv18LZfk2Qyk8hTki-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Perfil curioso" id="DlKxnweB7R4OV9B1utsx">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-0" />
+        <mxCell id="jo1615jr7xqsDsRYLgfN-1" parent="jo1615jr7xqsDsRYLgfN-0" />
+        <mxCell id="jo1615jr7xqsDsRYLgfN-2" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Perfil curioso&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="90" y="415" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-3" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="277.61" y="100" width="368.78" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-4" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Plataforma de ensino gamificada&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="382" y="140" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-5" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Acessar curso de forma simples e direta&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="334" y="220" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-6" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Navegar pelos materiais com facilidade&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="334" y="377" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-7" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Resolver exercícios&amp;nbsp;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="334" y="455" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-8" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Ter feedback amigável&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="334" y="690" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="jo1615jr7xqsDsRYLgfN-1" source="jo1615jr7xqsDsRYLgfN-2" target="jo1615jr7xqsDsRYLgfN-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="jo1615jr7xqsDsRYLgfN-1" source="jo1615jr7xqsDsRYLgfN-2" target="jo1615jr7xqsDsRYLgfN-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-11" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="jo1615jr7xqsDsRYLgfN-1" source="jo1615jr7xqsDsRYLgfN-2" target="jo1615jr7xqsDsRYLgfN-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-12" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="jo1615jr7xqsDsRYLgfN-1" source="jo1615jr7xqsDsRYLgfN-2" target="jo1615jr7xqsDsRYLgfN-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-13" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Assistir aulas gravadas&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="334" y="298" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-14" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Sentir-se motivada a continuar, sem elementos de competição&amp;nbsp;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="334" y="533" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-15" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Sentir que está tendo progresso&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="jo1615jr7xqsDsRYLgfN-1">
+          <mxGeometry x="334" y="612" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-16" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="jo1615jr7xqsDsRYLgfN-1" source="jo1615jr7xqsDsRYLgfN-2" target="jo1615jr7xqsDsRYLgfN-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-17" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="jo1615jr7xqsDsRYLgfN-1" source="jo1615jr7xqsDsRYLgfN-2" target="jo1615jr7xqsDsRYLgfN-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jo1615jr7xqsDsRYLgfN-18" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="jo1615jr7xqsDsRYLgfN-1" source="jo1615jr7xqsDsRYLgfN-2" target="jo1615jr7xqsDsRYLgfN-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Perfil iniciante" id="BWpS0NmvuXPpUkWGE2vN">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-0" />
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-1" parent="eslcwRhLr5nEcvZAj6_4-0" />
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-2" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Perfil iniciante&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="90" y="415" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-3" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="277.61" y="100" width="368.78" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-4" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Plataforma de ensino gamificada&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="382" y="140" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-5" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Ter uma jornada simplificada do conteúdo&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="334" y="220" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-6" value="&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Área de ajuda e comentários&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="334" y="377" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-7" value="&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Acesso as aulas e exercícios&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="334" y="455" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-8" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Sentir-se motivada a continuar, sem elementos de competição&amp;nbsp;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="334" y="690" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-9" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="eslcwRhLr5nEcvZAj6_4-1" source="eslcwRhLr5nEcvZAj6_4-2" target="eslcwRhLr5nEcvZAj6_4-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="eslcwRhLr5nEcvZAj6_4-1" source="eslcwRhLr5nEcvZAj6_4-2" target="eslcwRhLr5nEcvZAj6_4-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-11" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="eslcwRhLr5nEcvZAj6_4-1" source="eslcwRhLr5nEcvZAj6_4-2" target="eslcwRhLr5nEcvZAj6_4-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-12" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="eslcwRhLr5nEcvZAj6_4-1" source="eslcwRhLr5nEcvZAj6_4-2" target="eslcwRhLr5nEcvZAj6_4-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-13" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Acesso ao suporte do professor&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="334" y="298" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-14" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Ter feedback amigável&amp;nbsp;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="334" y="533" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-15" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Sentir que está fazendo progresso&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="eslcwRhLr5nEcvZAj6_4-1">
+          <mxGeometry x="334" y="612" width="256" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-16" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="eslcwRhLr5nEcvZAj6_4-1" source="eslcwRhLr5nEcvZAj6_4-2" target="eslcwRhLr5nEcvZAj6_4-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-17" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="eslcwRhLr5nEcvZAj6_4-1" source="eslcwRhLr5nEcvZAj6_4-2" target="eslcwRhLr5nEcvZAj6_4-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eslcwRhLr5nEcvZAj6_4-18" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="eslcwRhLr5nEcvZAj6_4-1" source="eslcwRhLr5nEcvZAj6_4-2" target="eslcwRhLr5nEcvZAj6_4-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
